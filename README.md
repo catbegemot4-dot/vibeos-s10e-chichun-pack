@@ -1,4 +1,6 @@
 # vibeos-s10e-chichun-pack
+# this is only for beyond0lte not beyond1lte  not beyond2lte
+
 
 <img width="540" height="1140" alt="preview" src="https://github.com/user-attachments/assets/65d8b7d2-95f9-45f9-b199-aec1f12febb1" />
 
