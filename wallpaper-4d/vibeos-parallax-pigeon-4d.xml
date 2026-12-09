@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE wallpapers SYSTEM "gnome-wp-list.dtd">
+<wallpapers>
+  <wallpaper deleted="false">
+    <name>Pigeon 4D</name>
+    <filename>/usr/share/vibeos-launcher/parallax/pigeon-4d/wallpaper.jpg</filename>
+    <filename-dark>/usr/share/vibeos-launcher/parallax/pigeon-4d/wallpaper.jpg</filename-dark>
+    <options>zoom</options>
+  </wallpaper>
+</wallpapers>
