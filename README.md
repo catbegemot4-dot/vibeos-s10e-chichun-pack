@@ -1,5 +1,7 @@
-<img width="540" height="1140" alt="preview" src="https://github.com/user-attachments/assets/65d8b7d2-95f9-45f9-b199-aec1f12febb1" />
 # vibeos-s10e-chichun-pack
+
+<img width="540" height="1140" alt="preview" src="https://github.com/user-attachments/assets/65d8b7d2-95f9-45f9-b199-aec1f12febb1" />
+
 
 Custom space-themed **4D parallax wallpaper** (`pigeon-4d`) and matching **S-Boot `up_param` boot & Download Mode screens** for **Samsung Galaxy S10e (`beyond0lte`)** running **VibeOS**.
 
